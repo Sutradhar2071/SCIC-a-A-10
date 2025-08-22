@@ -8,7 +8,7 @@ The project features a clean, modern, and responsive UI.
 ---
 
 ## 🔹 Live Site
-[Live Demo] https://scic-a-a-10.vercel.app/  
+Live : https://scic-a-a-10.vercel.app/  
 
 
 ---
