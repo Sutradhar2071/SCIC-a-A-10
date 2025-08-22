@@ -1,7 +1,20 @@
-// data/products.js
 export const products = [
-  { id: 1, name: "Laptop", description: "High performance for work & study.", price: 1200 },
-  { id: 2, name: "Phone", description: "Stay connected anywhere anytime.", price: 700 },
-  { id: 3, name: "Headphones", description: "Crystal clear sound & noise cancellation.", price: 150 },
-  { id: 4, name: "Smartwatch", description: "Track your fitness & notifications.", price: 250 },
+  {
+    id: "1",
+    name: "Product 1",
+    description: "This is product 1",
+    price: 50,
+  },
+  {
+    id: "2",
+    name: "Product 2",
+    description: "This is product 2",
+    price: 80,
+  },
+  {
+    id: "3",
+    name: "Product 3",
+    description: "This is product 3",
+    price: 120,
+  },
 ];
